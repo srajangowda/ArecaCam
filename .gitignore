@@ -1,0 +1,7 @@
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+test_annotated.jpg
+arecacam_data/
